@@ -1,0 +1,30 @@
+# ============================================================
+# FICHIERS SENSIBLES — ne jamais committer
+# ============================================================
+
+# Variables avec mots de passe, IPs personnelles, clés
+terraform.tfvars
+
+# État Terraform — contient les IDs de ressources Azure
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Cache provider Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Clés SSH
+*.pem
+*.key
+id_rsa
+id_ed25519
+terraform-azure-rsa
+
+# Guide personnel du TP
+GUIDE-TP.md
+
+# Divers
+.DS_Store
+*.log
